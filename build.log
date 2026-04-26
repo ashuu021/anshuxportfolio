@@ -1,0 +1,142 @@
+
+> anshuxportfolio@0.1.0 build
+> next build
+
+▲ Next.js 16.2.4 (Turbopack)
+
+  Creating an optimized production build ...
+
+> Build error occurred
+Error: Turbopack build failed with 4 errors:
+./src/components/desktop/apps/ReadmeApp.tsx:4:1
+Export Github doesn't exist in target module
+  [90m2 |[0m
+  [90m3 |[0m [36mimport[0m { portfolioData } [36mfrom[0m [32m"@/data/mockData"[0m;
+[31m[1m>[0m [90m4 |[0m [36mimport[0m { [33mFileText[0m, [33mGithub[0m, [33mLinkedin[0m, [33mGlobe[0m } [36mfrom[0m [32m"lucide-react"[0m;
+  [90m  |[0m [31m[1m^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^[0m
+  [90m5 |[0m
+  [90m6 |[0m [36mexport[0m [36mdefault[0m [36mfunction[0m [33mReadmeApp[0m() {
+  [90m7 |[0m   [36mreturn[0m (
+
+The export Github was not found in module [project]/node_modules/lucide-react/dist/esm/lucide-react.mjs [app-client] (ecmascript).
+Did you mean to import Gift?
+All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the requested export doesn't exist.
+
+Import traces:
+  Client Component Browser:
+    ./src/components/desktop/apps/ReadmeApp.tsx [Client Component Browser]
+    ./src/components/desktop/WindowManager.tsx [Client Component Browser]
+    ./src/components/desktop/Desktop.tsx [Client Component Browser]
+    ./src/components/desktop/DesktopEnvironment.tsx [Client Component Browser]
+    ./src/app/page.tsx [Client Component Browser]
+    ./src/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./src/components/desktop/apps/ReadmeApp.tsx [Client Component SSR]
+    ./src/components/desktop/WindowManager.tsx [Client Component SSR]
+    ./src/components/desktop/Desktop.tsx [Client Component SSR]
+    ./src/components/desktop/DesktopEnvironment.tsx [Client Component SSR]
+    ./src/app/page.tsx [Client Component SSR]
+    ./src/app/page.tsx [Server Component]
+
+
+./src/components/desktop/apps/ReadmeApp.tsx:4:1
+Export Github doesn't exist in target module
+  [90m2 |[0m
+  [90m3 |[0m [36mimport[0m { portfolioData } [36mfrom[0m [32m"@/data/mockData"[0m;
+[31m[1m>[0m [90m4 |[0m [36mimport[0m { [33mFileText[0m, [33mGithub[0m, [33mLinkedin[0m, [33mGlobe[0m } [36mfrom[0m [32m"lucide-react"[0m;
+  [90m  |[0m [31m[1m^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^[0m
+  [90m5 |[0m
+  [90m6 |[0m [36mexport[0m [36mdefault[0m [36mfunction[0m [33mReadmeApp[0m() {
+  [90m7 |[0m   [36mreturn[0m (
+
+The export Github was not found in module [project]/node_modules/lucide-react/dist/esm/lucide-react.mjs [app-ssr] (ecmascript).
+Did you mean to import Gift?
+All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the requested export doesn't exist.
+
+Import traces:
+  Client Component Browser:
+    ./src/components/desktop/apps/ReadmeApp.tsx [Client Component Browser]
+    ./src/components/desktop/WindowManager.tsx [Client Component Browser]
+    ./src/components/desktop/Desktop.tsx [Client Component Browser]
+    ./src/components/desktop/DesktopEnvironment.tsx [Client Component Browser]
+    ./src/app/page.tsx [Client Component Browser]
+    ./src/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./src/components/desktop/apps/ReadmeApp.tsx [Client Component SSR]
+    ./src/components/desktop/WindowManager.tsx [Client Component SSR]
+    ./src/components/desktop/Desktop.tsx [Client Component SSR]
+    ./src/components/desktop/DesktopEnvironment.tsx [Client Component SSR]
+    ./src/app/page.tsx [Client Component SSR]
+    ./src/app/page.tsx [Server Component]
+
+
+./src/components/desktop/apps/ReadmeApp.tsx:4:1
+Export Linkedin doesn't exist in target module
+  [90m2 |[0m
+  [90m3 |[0m [36mimport[0m { portfolioData } [36mfrom[0m [32m"@/data/mockData"[0m;
+[31m[1m>[0m [90m4 |[0m [36mimport[0m { [33mFileText[0m, [33mGithub[0m, [33mLinkedin[0m, [33mGlobe[0m } [36mfrom[0m [32m"lucide-react"[0m;
+  [90m  |[0m [31m[1m^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^[0m
+  [90m5 |[0m
+  [90m6 |[0m [36mexport[0m [36mdefault[0m [36mfunction[0m [33mReadmeApp[0m() {
+  [90m7 |[0m   [36mreturn[0m (
+
+The export Linkedin was not found in module [project]/node_modules/lucide-react/dist/esm/lucide-react.mjs [app-client] (ecmascript).
+Did you mean to import Link?
+All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the requested export doesn't exist.
+
+Import traces:
+  Client Component Browser:
+    ./src/components/desktop/apps/ReadmeApp.tsx [Client Component Browser]
+    ./src/components/desktop/WindowManager.tsx [Client Component Browser]
+    ./src/components/desktop/Desktop.tsx [Client Component Browser]
+    ./src/components/desktop/DesktopEnvironment.tsx [Client Component Browser]
+    ./src/app/page.tsx [Client Component Browser]
+    ./src/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./src/components/desktop/apps/ReadmeApp.tsx [Client Component SSR]
+    ./src/components/desktop/WindowManager.tsx [Client Component SSR]
+    ./src/components/desktop/Desktop.tsx [Client Component SSR]
+    ./src/components/desktop/DesktopEnvironment.tsx [Client Component SSR]
+    ./src/app/page.tsx [Client Component SSR]
+    ./src/app/page.tsx [Server Component]
+
+
+./src/components/desktop/apps/ReadmeApp.tsx:4:1
+Export Linkedin doesn't exist in target module
+  [90m2 |[0m
+  [90m3 |[0m [36mimport[0m { portfolioData } [36mfrom[0m [32m"@/data/mockData"[0m;
+[31m[1m>[0m [90m4 |[0m [36mimport[0m { [33mFileText[0m, [33mGithub[0m, [33mLinkedin[0m, [33mGlobe[0m } [36mfrom[0m [32m"lucide-react"[0m;
+  [90m  |[0m [31m[1m^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^[0m
+  [90m5 |[0m
+  [90m6 |[0m [36mexport[0m [36mdefault[0m [36mfunction[0m [33mReadmeApp[0m() {
+  [90m7 |[0m   [36mreturn[0m (
+
+The export Linkedin was not found in module [project]/node_modules/lucide-react/dist/esm/lucide-react.mjs [app-ssr] (ecmascript).
+Did you mean to import Link?
+All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the requested export doesn't exist.
+
+Import traces:
+  Client Component Browser:
+    ./src/components/desktop/apps/ReadmeApp.tsx [Client Component Browser]
+    ./src/components/desktop/WindowManager.tsx [Client Component Browser]
+    ./src/components/desktop/Desktop.tsx [Client Component Browser]
+    ./src/components/desktop/DesktopEnvironment.tsx [Client Component Browser]
+    ./src/app/page.tsx [Client Component Browser]
+    ./src/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./src/components/desktop/apps/ReadmeApp.tsx [Client Component SSR]
+    ./src/components/desktop/WindowManager.tsx [Client Component SSR]
+    ./src/components/desktop/Desktop.tsx [Client Component SSR]
+    ./src/components/desktop/DesktopEnvironment.tsx [Client Component SSR]
+    ./src/app/page.tsx [Client Component SSR]
+    ./src/app/page.tsx [Server Component]
+
+
+    at <unknown> (./src/components/desktop/apps/ReadmeApp.tsx:4:1)
+    at <unknown> (./src/components/desktop/apps/ReadmeApp.tsx:4:1)
+    at <unknown> (./src/components/desktop/apps/ReadmeApp.tsx:4:1)
+    at <unknown> (./src/components/desktop/apps/ReadmeApp.tsx:4:1)
